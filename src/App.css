@@ -34,9 +34,28 @@
 }
 
 .card {
-  padding: 2em;
+  height: 200px;
+  width: 200px;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: lightslategray;
 }
 
 .read-the-docs {
   color: #888;
+}
+
+.grid {
+  display: flex;
+  width: 100%;
+  gap: 24px;
+  max-width: 874px;
+  flex-wrap: wrap;
+}
+
+.symbol {
+  font-size: 8rem;
+  margin: 0;
 }
